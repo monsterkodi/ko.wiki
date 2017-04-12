@@ -5,7 +5,6 @@
 #   000       000   000  000 0 000  000 0 000  000   000  000  0000  000   000  000      000  000  0000  000     
 #    0000000   0000000   000   000  000   000  000   000  000   000  0000000    0000000  000  000   000  00000000
 --->
-# commandline
 
 operates in different modes:
 - **open** new window
@@ -20,7 +19,7 @@ each mode keeps it's own history
 
 clicking on the command name lists all modes and their shortcuts:
     
-![commandline](md/commandline.png)
+![commandline](img/commandline.png)
 
 while the commandline has focus:
 - **^up|down** move command input up|down

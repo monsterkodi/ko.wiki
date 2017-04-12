@@ -5,12 +5,10 @@
 #   000   000  000  000  0000  000   000  000   000  000   000       000
 #   00     00  000  000   000  0000000     0000000   00     00  0000000 
 --->
-## windows
-
 ko is a multi window application. 
 it compensates a lacking tabbing feature by autoalignment of tiled windows and fast switching to recent files.
 
-shortcuts:
+#### shortcuts:
 - **⌘⌥A** switch between tiled and stacked windows
 - **^W** close file in active window
 - **⌘W** close active window

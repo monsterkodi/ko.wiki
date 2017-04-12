@@ -5,11 +5,10 @@
 #      000     000       000   000  000 0 000
 #      000     00000000  000   000  000   000
 --->
-## term
 
 - **⌘T** to activate pseudo terminal input
 
-special commands
+#### special commands
 - **alias**
     - without argument: list aliases
     - with one argument: clear alias
@@ -37,4 +36,4 @@ classes, funcs, files and words results can be filtered by adding arguments
 all other commands are passed to a child process running bash
 - only works for commands that terminate!
 
-![terminal](md/terminal.png)
+![terminal](img/terminal.png)

@@ -5,10 +5,9 @@
 #   000  000  0000  000       000   000
 #   000  000   000  000        0000000 
 --->
-## info
 at the right end of the commandline (above the editor minimap) some useful numbers are displayed:
 
-![info](md/info.png)
+![info](img/info.png)
 - top row:
     - cursor column
     - [cursors]

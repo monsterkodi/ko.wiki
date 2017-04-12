@@ -5,7 +5,6 @@
 #   000 0 000  000   000  000       000   000  000   000
 #   000   000  000   000   0000000  000   000   0000000 
 --->
-## macro
 general macros
 - **inv** toggle display of line endings
 - **fps** toggle the fps graph besides the info area

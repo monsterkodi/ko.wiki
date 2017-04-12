@@ -5,8 +5,6 @@
 #   000 0 000  000   000  000         000     000  000       000   000  000   000       000  000   000  000   000       000
 #   000   000   0000000   0000000     000     000   0000000   0000000   000   000  0000000    0000000   000   000  0000000 
 --->
-## multicursors
-
 ko differs a bit from common implementations of multicursors:
 - not all cursors are equal:
     - main cursor is always distuingishable
@@ -18,9 +16,9 @@ ko differs a bit from common implementations of multicursors:
     - the orange/yellow position shows where text will be inserted
     - missing spaces are added automatically in multicursor mode
 
-![cursors](md/cursors.png)
+![cursors](img/cursors.png)
 
-shortcuts:
+#### shortcuts:
 - **⌘click**               add or remove single cursor
 - **⌘up|down**             grow all vertical cursor lines up or down
 - **^⇧up|down**            grow only main cursor line up or down

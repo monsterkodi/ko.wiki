@@ -7,28 +7,29 @@
 --->
 
 the commandline operates in different modes:
-- **open** new window
-- **find** Find /find/ /Find/ fiZd f*nd
-- **search** Search /search/ /Search/
-- **goto** selecto
-- **term** Term
+- **open**
+- **find**
+- **search**
+- **goto**
+- **term**
 - **coffee**
 - **macro**
 
 some commands have submodes that change the original behavior slightly.
+
 for example the **open** command has the submode **new window**.
 
 clicking on the command name lists all modes and their shortcuts:
     
 ![commandline](img/commandline.png)
 
-#### shortcuts for all modes:
+#### shortcuts for moving the commandline:
 - **^up|down** move command input up|down
 - **⌘up|down** move command input to top|bottom of window
 - **⌥up|down** move command input a quarter of window up|down
-- **up** previous history item
 
 #### command history
 
-each mode keeps it's own history
+each mode keeps it's own history.
 
+press **up** to select the previous history item.

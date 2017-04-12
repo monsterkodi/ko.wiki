@@ -5,13 +5,12 @@
 #   000   000  000   000     000     000   000
 #    0000000    0000000      000      0000000 
 --->
-- **⌘;** activates goto command
-- **text** jump to function, class or file (fuzzy matched)
-- **positive number** jump to line
-- **negative number** jump to line relative to end of file
+**⌘;** activates the goto command
+
+enter some **text** to jump to a function, class or file (fuzzy matched)
+
+enter a number to jump to the line.
+
+use negative numbers to jump relative to the end of the file.
 
 ![goto](img/goto.png)
-
-in editor:
-- **⌥enter** goto word under main cursor
-- **⌥click** goto clicked word

@@ -7,9 +7,7 @@
 --->
 the search command searches all files in the current project
 
-the main mode searches case insensitive
-
-#### subcommands
+#### commands
 - **⌘⇧F**   case   insensitive
 - **^⇧F**   case   sensitive
 - **⌥⇧F**   regexp insensitive

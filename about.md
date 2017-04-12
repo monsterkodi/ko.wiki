@@ -22,7 +22,5 @@
 - [install](./install)
 - [todo](./todo)
 
-#### pre-release
-
 **ko** is in active development, use at your own risk!
 

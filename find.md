@@ -5,7 +5,6 @@
 #   000       000  000  0000  000   000
 #   000       000  000   000  0000000  
 --->
-## find
 search in current file
 - **⌘F**  case insensitive
 - **^F**  case sensitive

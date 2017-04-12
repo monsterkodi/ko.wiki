@@ -5,14 +5,20 @@
 #        000  000       000   000  000   000  000       000   000
 #   0000000   00000000  000   000  000   000   0000000  000   000
 --->
-## search
-search in project files
+the search command searches all files in the current project
+
+the main mode searches case insensitive
+
+#### subcommands
 - **⌘⇧F**   case   insensitive
 - **^⇧F**   case   sensitive
 - **⌥⇧F**   regexp insensitive
 - **^⌥⇧F**  regexp sensitive
     
-editing search result lines will ...
+#### editing search results
+
+will ...
+
 - mark them for saving
 - changes are propagated immediately to all open files
 - **⌘S** (while the search-results view has focus) will save all pending changes in open **and** closed files
@@ -22,6 +28,6 @@ editing search result lines will ...
 - this is a very powerful feature but not tested thoroughly yet and probably not working correctly in all cases!
 - use at your own risk! backup your files!
 
-![search](md/search.png)
+![search](img/search.png)
 
 

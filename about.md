@@ -22,5 +22,3 @@
 - [install](./install)
 - [todo](./todo)
 
-**ko** is in active development, use at your own risk!
-

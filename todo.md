@@ -1,14 +1,35 @@
 # todo/ideas
 
 - browser
+    - hide hover item when navigating and mouse not moved
+    - fix hover for files
+    - nicer funcs 
+        - spaces
+        - indent
+    - browse objects (window)
     - term command
-    - dirs, files, funcs, object (window)
+    - coffee command (to browse objects)
+    - image content
+    - fix vertical scroll (active row not visible)
+    - don't clear commandline on start of open command when path is set from browser
+    - browse large mode command+shift+.
+    - add browse to command button list
+    - don't navigate to file when already active
+    - use file colors in browse/commandline?
 
-- fix|test search result editing
-- fix foreign edits
-- fix horizontal scrolling
+- fix horizontal scrolling in editor
+- fix clicking into inactive window not immediately setting cursor?
+
+- fix split
+    - commandline vanishing on multiple jumpTo results
+- seperate editor features like actions
+    - test and fix coffee script then-magic
 - fix prefs for split
 - fix triple quote input|delete
+- fix foreign edits
+- fix|test search result editing
+
+- refactor konrad code
 
 - make jumpTo work over project boundaries
 - coffee command in window process

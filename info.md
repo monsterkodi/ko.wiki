@@ -29,4 +29,4 @@ when clicking on these numbers:
 - selections|highlights|cursors
     - clear the selections|highlights|cursors
 - indexed classes|functions|files|words
-    - run the term command classes|funcs|files|words
+    - run the term command class|func|file|word

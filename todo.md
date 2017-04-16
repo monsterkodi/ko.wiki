@@ -1,9 +1,6 @@
 # todo/ideas
 
 - browser
-    - nicer funcs 
-        - spaces
-        - indent
     - browse objects (window)
     - start consecutive searches from current items
     - don't clear commandline on start of open command when path is set from browser
@@ -33,7 +30,6 @@
 
 - macro to show prefs
 - fix broken history in prefs
-- make prefs work over ipc instead of file lock
 
 - set breakpoints in electron
 

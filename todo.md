@@ -1,31 +1,31 @@
 # todo/ideas
 
+- fix|test search-result editing
+- fix foreign edits
+- fix split
+    - commandline vanishing on multiple jumpTo results
+    
+- show changed lines in undo buffer in left scrollbar, maybe as heatmap?
+
 - browser
     - browse objects (window)
     - start consecutive searches from current items
-    - don't clear commandline on start of open command when path is set from browser
     - don't navigate to file when already active
     - term command
     - coffee command (to browse objects)
 
 - fix clicking into inactive window not immediately setting cursor?
-- fix /find|search/
 
-- fix split
-    - commandline vanishing on multiple jumpTo results
 - seperate editor features like actions
-    - test and fix coffee script then-magic
-- fix prefs for split
+    - test and fix coffee-script *then-magic*
 - fix triple quote input|delete
-- fix foreign edits
-- fix|test search result editing
-
-- refactor konrad code
 
 - make jumpTo work over project boundaries
 - coffee command in window process
 
-- other windows in titlebar?
+- refactor konrad code
+
+- number of windows in titlebar?
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
 
 - macro to show prefs
@@ -43,7 +43,7 @@
 - make stickySelection mode more visible (show commandline?)
 - set and restore cursors when search saves
 
-- macro to list project|pkg dirs
+- term command to list project|pkg dirs
 
 - limit size of range for bracket matching 
 

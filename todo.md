@@ -1,5 +1,6 @@
 #### todo/ideas
 
+- make open command work with line numbers
 - show changed lines in undo buffer in left scrollbar, maybe as heatmap?
 
 - browser

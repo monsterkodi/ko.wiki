@@ -1,10 +1,5 @@
-# todo/ideas
+#### todo/ideas
 
-- fix|test search-result editing
-- fix foreign edits
-- fix split
-    - commandline vanishing on multiple jumpTo results
-    
 - show changed lines in undo buffer in left scrollbar, maybe as heatmap?
 
 - browser

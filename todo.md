@@ -12,7 +12,6 @@
 - fix clicking into inactive window not immediately setting cursor?
 
 - seperate editor features like actions
-    - test and fix coffee-script *then-magic*
 - fix triple quote input|delete
 
 - make jumpTo work over project boundaries

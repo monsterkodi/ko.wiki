@@ -1,15 +1,14 @@
 #### todo/ideas
 
-- make open command work with line numbers
-- show changed lines in undo buffer in left scrollbar, maybe as heatmap?
-
 - browser
-    - browse objects (window)
+    - display html and js in editor
     - start consecutive searches from current items
     - don't navigate to file when already active
-    - term command
-    - coffee command (to browse objects)
+    - term command?
+    - macro to browse prefs? .prefs.store
+    - remember browsed objects
 
+- show changed lines in undo buffer in left scrollbar, maybe as heatmap?
 - fix clicking into inactive window not immediately setting cursor?
 
 - seperate editor features like actions
@@ -24,7 +23,6 @@
 - number of windows in titlebar?
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
 
-- macro to show prefs
 - fix broken history in prefs
 
 - set breakpoints in electron
@@ -36,8 +34,6 @@
 
 - list actions instead of cheet.md in help macro
 - check large file performance
-- make stickySelection mode more visible (show commandline?)
-- set and restore cursors when search saves
 
 - term command to list project|pkg dirs
 

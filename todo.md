@@ -4,22 +4,17 @@
     - display html and js in editor
     - start consecutive searches from current items
     - don't navigate to file when already active
+    - sort functions by line number
     - term command?
     - macro to browse prefs? .prefs.store
     - remember browsed objects
 
 - show changed lines in undo buffer in left scrollbar, maybe as heatmap?
-- fix clicking into inactive window not immediately setting cursor?
-
-- seperate editor features like actions
-- fix triple quote input|delete
 
 - make jumpTo work over project boundaries
-- coffee command in window process
 
 - refactor konrad code
 
-- number of windows in titlebar?
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
 
 - fix broken history in prefs
@@ -40,7 +35,7 @@
 
 #### editing
 - rectangular text selection via mouse
-- double click into selection: remove from selection when mod == ctrl 
+- double click into selection: remove from selection when mod == shift 
 - don't scroll when no new range added with command+d
 - delete forward swallows spaces?
 - when pasting text at indent level, remove leading space columns

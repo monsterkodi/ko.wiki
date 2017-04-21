@@ -9,8 +9,8 @@
 
 enter some **text** to jump to a function, class or file (fuzzy matched)
 
-enter a number to jump to the line.
+enter a **number** to jump to the line.
 
-use negative numbers to jump relative to the end of the file.
+negative numbers can be used to jump relative to the end of the file.
 
 ![goto](img/goto.png)

@@ -1,15 +1,16 @@
 #### todo/ideas
 
+- diffbar
+    - git watch to update
+
 - browser
     - display html and js in editor
     - start consecutive searches from current items
     - don't navigate to file when already active
     - sort functions by line number
-    - term command?
-    - macro to browse prefs? .prefs.store
+    - term command: .name 
     - remember browsed objects
-
-- show changed lines in undo buffer in left scrollbar, maybe as heatmap?
+    - macro to browse prefs? (.prefs.store)
 
 - make jumpTo work over project boundaries
 
@@ -50,7 +51,6 @@
 - fix broken syntax highlighting when editing
 
 #### nice to have
-- git status in numbers
 - dirty status in window list
 - navigation overview as columns of minimaps (ctrl+alt+esc|up|down)
 - resizable minimap

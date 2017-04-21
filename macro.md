@@ -6,6 +6,8 @@
 #   000   000  000   000   0000000  000   000   0000000 
 --->
 general
+- **help** displays a list of keyboard shortcuts
+- **test** runs tests
 - **inv** toggle display of line endings
 - **fps** toggle the fps graph besides the info area
 

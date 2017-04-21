@@ -1,9 +1,10 @@
 #### todo/ideas
 
 - diffbar
-    - git watch to update
+    - watch .git to update diffbar when rev changes
 
 - browser
+    - display git status somehow
     - display html and js in editor
     - start consecutive searches from current items
     - don't navigate to file when already active
@@ -43,20 +44,13 @@
 - multicursors and indent when pasting multiple lines at single cursor in col > 0
 - update cursor positions on foreign changes
 
-#### commands
-- ls (color-ls + meta?)
-- cat images?
-
 #### terminal
 - fix broken syntax highlighting when editing
+- ls (color-ls + meta?)
 
 #### nice to have
 - dirty status in window list
-- navigation overview as columns of minimaps (ctrl+alt+esc|up|down)
 - resizable minimap
-- shortcut for renaming file
-- clean empty buffers on open file
-- save window positions as layouts
-- tail -f mode    
-- customization
+- macro for renaming file
+- tail -f mode?
 - correct highlighting of multiline- and complex strings (string interpolation)

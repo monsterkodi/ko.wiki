@@ -1,7 +1,18 @@
 #### todo/ideas
 
+- tabs
+    - dragable
+    - move with keyboard 'command+alt+shift+left|right'
+    - display git status?
+    - don't save on switching tabs, save state in tab instead
+    - prevent opening of multiple tabs with same file
+    - fix full path name on hover
+    - update project prefix of neighbor tabs on close and file change
+
+- fix meta 'class' not opening new file
+
 - diffbar
-    - watch .git to update diffbar when rev changes
+    - watch .git to update when rev changes
 
 - browser
     - display git status somehow

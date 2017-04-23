@@ -1,13 +1,11 @@
 #### todo/ideas
 
 - tabs
-    - dragable
-    - move with keyboard 'command+alt+shift+left|right'
-    - display git status?
-    - don't save on switching tabs, save state in tab instead
-    - prevent opening of multiple tabs with same file
-    - fix full path name on hover
     - update project prefix of neighbor tabs on close and file change
+    - prevent opening of multiple tabs with same file
+    - make tabs dragable
+    - don't save on switching tabs, save state in tab instead
+    - display git status?
 
 - fix meta 'class' not opening new file
 

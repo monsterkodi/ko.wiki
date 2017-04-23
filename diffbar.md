@@ -11,4 +11,9 @@ ko displays git diff status in the line numbers:
 - green: changed lines
 - blue: inserted lines
 
-press **⌘U** to revert all lines with a cursor to previous git commit
+#### revert to commit 
+
+press **⌘U** to revert all lines with a cursor to previous git commit.
+
+this feature should only be used on unmodified buffers since the differences shown are 
+relatative to the file on disk.

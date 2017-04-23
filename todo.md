@@ -1,9 +1,7 @@
 #### todo/ideas
 
 - tabs
-    - update project prefix of neighbor tabs on close and file change
-    - prevent opening of multiple tabs with same file
-    - make tabs dragable
+    - propagate changes to foreign inactive tabs
     - don't save on switching tabs, save state in tab instead
     - display git status?
 

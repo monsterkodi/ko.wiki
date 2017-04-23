@@ -26,6 +26,7 @@
 - [window](./windows)
     - [minimap](./minimap)
     - [info](./info)
+    - [tabs](./tabs)
 - [shortcuts](./shortcuts)
 - [settings](./settings)
 - [install](./install)

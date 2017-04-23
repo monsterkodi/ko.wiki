@@ -8,7 +8,7 @@
 
 ![terminal](img/terminal.png)
 
-**⌘T** activates the pseudo terminal
+**⌘,** activates the pseudo terminal
 
 #### special commands
 - **alias** [[name] command]

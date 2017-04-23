@@ -37,6 +37,9 @@
 - file browser displays some common image formats
 - object browser displays outerHTML of DOM elements and javascript of functions
 
+**[git differences](./diffbar) in line numbers**
+- easy to revert single or multiple lines to last commit
+
 **[minimap](./minimap)**
 - shows cursors, highlights and selections
 - can be used to select large portions of text

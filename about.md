@@ -24,6 +24,7 @@
     - [asciiheader](./asciiheader)
     - [matching](./matching)
 - [window](./windows)
+    - [diff](./diffbar)
     - [minimap](./minimap)
     - [info](./info)
     - [tabs](./tabs)

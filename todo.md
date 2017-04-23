@@ -4,6 +4,7 @@
     - propagate changes to foreign inactive tabs
     - don't save on switching tabs, save state in tab instead
     - display git status?
+    - disable drag of single tab
 
 - fix meta 'class' not opening new file
 

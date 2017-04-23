@@ -31,9 +31,11 @@
     - edits can be saved back to files
     - more powerful than conventional search and replace
 
-**multicursors**
-- a little less chaotic than some other implementations
-- powerful set of keyboard shortcuts for modification of cursors
+**[browser](./browser)**
+- column based browser inspired by the first Porject Builder
+- can navigate directories as well as objects
+- file browser displays some common image formats
+- object browser displays outerHTML of DOM elements and javascript of functions
 
 **minimap**
 - shows cursors, highlights and selections
@@ -41,6 +43,10 @@
 - sets cursor by default when dragging/clicking
 - easy to insert ascii-headers that show up nicely in the minimap
 - it's so nice, that event the log view has a minimap :)
+
+**multicursors**
+- a little less chaotic than some other implementations
+- powerful set of keyboard shortcuts for modification of cursors
 
 **autocomplete**
 - completes words from visited files and project files

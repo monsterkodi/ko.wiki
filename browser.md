@@ -15,3 +15,7 @@ press **⌘.** to load the current file into the browser.
 if a file is selected, the last column displays
 - classes and methods for coffee-script files
 - an image for image files
+
+the browser can also be used to display objects in the window process:
+- enter a . ('dot') in the 'coffee' console to browse the window object
+- enter .object to browse an arbitrary object

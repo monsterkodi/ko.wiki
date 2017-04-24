@@ -1,5 +1,12 @@
 #### todo/ideas
 
+- debugger
+    - store breakpoints in debugger to prefs
+    - retrieve breakpoints from debugger on opening file
+    - update moved breakpoints to debugger before save
+    - debug command
+    - control buttons in commandline
+
 - tabs
     - propagate changes to foreign inactive tabs
     - don't save on switching tabs, save state in tab instead
@@ -12,6 +19,7 @@
     - watch .git to update when rev changes
 
 - browser
+    - fix scroll in empty columns
     - display git status somehow
     - display html and js in editor
     - start consecutive searches from current items

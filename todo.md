@@ -2,32 +2,30 @@
 
 - debugger
     - store breakpoints in debugger to prefs
-    - retrieve breakpoints from debugger on opening file
     - update moved breakpoints to debugger before save
-    - debug command
-    - control buttons in commandline
 
 - tabs
     - propagate changes to foreign inactive tabs
     - don't save on switching tabs, save state in tab instead
     - display git status?
     - disable drag of single tab
+    - drag and drop between windows?
 
-- fix meta 'class' not opening new file
+- fix meta 'class' sometimes not opening new file
+- fix window list
+    - list tabs with dirty state
 
 - diffbar
     - watch .git to update when rev changes
 
 - browser
-    - fix scroll in empty columns
+    - don't navigate to file when already active
     - display git status somehow
     - display html and js in editor
     - start consecutive searches from current items
-    - don't navigate to file when already active
     - sort functions by line number
-    - term command: .name 
+    - term command: .dir
     - remember browsed objects
-    - macro to browse prefs? (.prefs.store)
 
 - make jumpTo work over project boundaries
 
@@ -36,8 +34,6 @@
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
 
 - fix broken history in prefs
-
-- set breakpoints in electron
 
 - fix shift click whith multiple selections 
 - highlights:
@@ -65,8 +61,6 @@
 - ls (color-ls + meta?)
 
 #### nice to have
-- dirty status in window list
 - resizable minimap
 - macro for renaming file
-- tail -f mode?
 - correct highlighting of multiline- and complex strings (string interpolation)

@@ -3,6 +3,8 @@
 - debugger
     - store breakpoints in debugger to prefs
     - update moved breakpoints to debugger before save
+    - set breakpoint in debugged window from debugger window
+    - display breakpoints of debugged window in debugger window
 
 - tabs
     - propagate changes to foreign inactive tabs
@@ -11,6 +13,7 @@
     - disable drag of single tab
     - drag and drop between windows?
 
+- fix first commands in termal (echo)
 - fix meta 'class' sometimes not opening new file
 - fix window list
     - list tabs with dirty state
@@ -20,6 +23,7 @@
 
 - browser
     - don't navigate to file when already active
+    - incremental updates from debugger
     - display git status somehow
     - display html and js in editor
     - start consecutive searches from current items

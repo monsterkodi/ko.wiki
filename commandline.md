@@ -24,12 +24,12 @@ clicking on the command name lists all modes and their shortcuts:
 ![commandline](img/commandline.png)
 
 #### shortcuts for moving the commandline:
-- **^up|down** move commandline up|down
-- **⌘up|down** move commandline to top|bottom of window
-- **⌥up|down** move commandline a quarter of window up|down
+- **`^up|down`** move commandline up|down
+- **`⌘up|down`** move commandline to top|bottom of window
+- **`⌥up|down`** move commandline a quarter of window up|down
 
 #### command history
 
 each mode keeps it's own history.
 
-press **up** to select the previous history item.
+press **`up`** to select the previous history item.

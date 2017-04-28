@@ -7,12 +7,12 @@
 --->
 
 #### shortcuts:
-- **⌘W** close window if it has one tab
-- **⌘⇧W** close all windows except active window
-- **⌘⇧N** clone current file in new window
-- **⌘⌥A** switch between tiled and stacked windows
+- **`⌘W`** close window if it has one tab
+- **`⌘⇧W`** close all windows except active window
+- **`⌘⇧N`** clone current file in new window
+- **`⌘⌥A`** switch between tiled and stacked windows
+- **`⌥[1-9]`** activate window with id
 - **⌥`** open window list
-- **⌥[1-9]** activate window with id
 - **⌘`** activate next window
 - **⌘⇧`** activate previous window
 

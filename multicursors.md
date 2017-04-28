@@ -19,11 +19,11 @@ ko differs a bit from common implementations of multicursors:
 ![cursors](img/cursors.png)
 
 #### shortcuts:
-- **⌘click**               add or remove single cursor
-- **⌘up|down**             grow all vertical cursor lines up or down
-- **^⇧up|down**            grow only main cursor line up or down
-- **^up|down|left|right**  move main cursor independently (clears other cursors when moving over them)
-- **^⌥up|down|left|right** align all cursors vertically with up|down|left|right-most cursor
-- **^⇧right**              align all cursors vertically with right-most cursor while moving text to the right
-- **⌘delete**              delete backwards over line boundaries
+- **`⌘click`**               add or remove single cursor
+- **`⌘up|down`**             grow all vertical cursor lines up or down
+- **`^⇧up|down`**            grow only main cursor line up or down
+- **`^up|down|left|right`**  move main cursor independently (clears other cursors when moving over them)
+- **`^⌥up|down|left|right`** align all cursors vertically with up|down|left|right-most cursor
+- **`^⇧right`**              align all cursors vertically with right-most cursor while moving text to the right
+- **`⌘delete`**              delete backwards over line boundaries
 

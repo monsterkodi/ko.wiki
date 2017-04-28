@@ -1,6 +1,26 @@
 #### todo/ideas
 
+- index 'describe' and 'it' test functions
+
+- browser
+    - show one line preview for objects values in next column
+    - don't navigate to file when already active
+    - incremental updates from debugger
+    - display git status somehow
+    - display html and js in editor
+    - start consecutive searches from current items
+    - sort functions by line number
+    - remember browsed objects
+
 - debugger
+    - make browser more usable
+        - activate stacktrace on breakpoint
+        - nicer stacktrace items
+        - filter stacktrace items with no function name?
+        - breakpoint names without dirs
+        - delete or deactivate breakpoints
+        - minimize first column size
+    - show current program pointer as arrow in meta
     - store breakpoints in debugger to prefs
     - update moved breakpoints to debugger before save
     - set breakpoint in debugged window from debugger window
@@ -13,7 +33,8 @@
     - disable drag of single tab
     - drag and drop between windows?
 
-- fix first commands in termal (echo)
+- fix too many lines in coffee output
+- fix first commands in terminal (echo)
 - fix meta 'class' sometimes not opening new file
 - fix window list
     - list tabs with dirty state
@@ -21,19 +42,11 @@
 - diffbar
     - watch .git to update when rev changes
 
-- browser
-    - don't navigate to file when already active
-    - incremental updates from debugger
-    - display git status somehow
-    - display html and js in editor
-    - start consecutive searches from current items
-    - sort functions by line number
-    - term command: .dir
-    - remember browsed objects
-
 - make jumpTo work over project boundaries
 
-- refactor konrad code
+- konrad
+    - refactor code
+    - fix not working when started with kappo
 
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
 

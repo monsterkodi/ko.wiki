@@ -37,8 +37,8 @@
 - file browser displays some common image formats
 - object browser displays outerHTML of DOM elements and javascript of functions
 
-**[git differences](./diffbar)**
-- shown in line numbers
+**[diffbar](./diffbar)**
+- git diff shown in line numbers
 - easy to revert single or multiple lines to last commit
 
 **[minimap](./minimap)**
@@ -60,10 +60,10 @@
 - for coffee, cpp, h, html, js, json, md, noon, pug, py, sh, styl       
 - ansi-colors in terminal view
 
-**[coffee-script](./coffeescript)**
+**[coffee-script](./coffee)**
 - automatically indexes local required files
 - terminal commands to list indexed classes, files or functions/methods
-- autoconverts 'simple' strings when "#{}" is inserted
-- removes 'then' when breaking single-line 'when' or 'if' statements  
-- adds 'then' when joining line after 'when' or 'if' statements  
+- autoconverts 'simple' strings when `#{}` is inserted
+- removes `then` when breaking single-line `when` or `if` statements  
+- adds `then` when joining line after `when` or `if` statements  
 - deletes whitespace after function names when surrounding selected arguments with ()

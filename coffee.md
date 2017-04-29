@@ -22,8 +22,8 @@ code execution can take place in the **main** or the **window** process:
     - results are persistent for the lifetime of the window
 
 in both cases the coffee-script environment has ...
-- common Math methods referenced on the global level: `sin`, `floor`, `min`, `max`, ...
-- some commonly used modules pre-required: `path`, `fs`, `post`, `noon`, `colors`, `electron`
+- Math methods referenced on the global level: `sin`, `floor`, `min`, `max`, ...
+- some modules pre-required: `path`, `fs`, `post`, `noon`, `colors`, `electron`
 
 #### object browser
 

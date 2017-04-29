@@ -1,6 +1,8 @@
 #### todo/ideas
 
+- don't put resolved coffee commands in history
 - index 'describe' and 'it' test functions
+- macro to insert color metas (like atom's pigments)
 
 - browser
     - show one line preview for objects values in next column

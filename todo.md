@@ -2,15 +2,12 @@
 
 - don't put resolved coffee commands in history
 - index 'describe' and 'it' test functions
-- macro to insert color metas (like atom's pigments)
 
 - browser
-    - show one line preview for objects values in next column
     - don't navigate to file when already active
     - incremental updates from debugger
     - display git status somehow
-    - display html and js in editor
-    - start consecutive searches from current items
+    - start consecutive searches from current item
     - sort functions by line number
     - remember browsed objects
 
@@ -36,10 +33,7 @@
     - drag and drop between windows?
 
 - fix too many lines in coffee output
-- fix first commands in terminal (echo)
 - fix meta 'class' sometimes not opening new file
-- fix window list
-    - list tabs with dirty state
 
 - diffbar
     - watch .git to update when rev changes

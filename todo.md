@@ -1,14 +1,9 @@
 #### todo/ideas
 
-- don't put resolved coffee commands in history
-- index 'describe' and 'it' test functions
-
 - browser
-    - don't navigate to file when already active
+    - start consecutive searches from current item
     - incremental updates from debugger
     - display git status somehow
-    - start consecutive searches from current item
-    - sort functions by line number
     - remember browsed objects
 
 - debugger
@@ -32,11 +27,7 @@
     - disable drag of single tab
     - drag and drop between windows?
 
-- fix too many lines in coffee output
 - fix meta 'class' sometimes not opening new file
-
-- diffbar
-    - watch .git to update when rev changes
 
 - make jumpTo work over project boundaries
 

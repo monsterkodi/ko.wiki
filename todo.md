@@ -1,7 +1,13 @@
 #### todo/ideas
 
+- tabs
+    - propagate changes to foreign inactive tabs
+    - don't save on switching tabs, save state in tab instead
+    - display git status?
+    - disable drag of single tab
+    - drag and drop between windows?
+
 - browser
-    - start consecutive searches from current item
     - incremental updates from debugger
     - display git status somehow
     - remember browsed objects
@@ -19,13 +25,6 @@
     - update moved breakpoints to debugger before save
     - set breakpoint in debugged window from debugger window
     - display breakpoints of debugged window in debugger window
-
-- tabs
-    - propagate changes to foreign inactive tabs
-    - don't save on switching tabs, save state in tab instead
-    - display git status?
-    - disable drag of single tab
-    - drag and drop between windows?
 
 - fix meta 'class' sometimes not opening new file
 

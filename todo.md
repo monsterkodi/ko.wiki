@@ -1,8 +1,6 @@
 #### todo/ideas
 
 - tabs
-    - propagate changes to foreign inactive tabs
-    - don't save on switching tabs, save state in tab instead
     - display git status?
     - disable drag of single tab
     - drag and drop between windows?
@@ -14,10 +12,6 @@
 
 - debugger
     - make browser more usable
-        - activate stacktrace on breakpoint
-        - nicer stacktrace items
-        - filter stacktrace items with no function name?
-        - breakpoint names without dirs
         - delete or deactivate breakpoints
         - minimize first column size
     - show current program pointer as arrow in meta

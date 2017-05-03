@@ -1,13 +1,14 @@
 <!---
-#   000  000   000  00000000   0000000 
-#   000  0000  000  000       000   000
-#   000  000 0 000  000000    000   000
-#   000  000  0000  000       000   000
-#   000  000   000  000        0000000 
+# 000  000   000  00000000   0000000 
+# 000  0000  000  000       000   000
+# 000  000 0 000  000000    000   000
+# 000  000  0000  000       000   000
+# 000  000   000  000        0000000 
 --->
-at the right end of the commandline (above the editor minimap) some useful numbers are displayed:
-
 ![info](img/info.png)
+
+at the right end of the commandline some useful numbers are displayed:
+
 - top row:
     - cursor column
     - [cursors]
@@ -22,11 +23,12 @@ at the right end of the commandline (above the editor minimap) some useful numbe
     - indexed words
 
 when clicking on these numbers:
-- cursor column|line
-    - set cursor to column|line 0
+- cursor column, cursor line
+    - set cursor to column or line 0
 - line count
     - set cursor to last line     
-- selections|highlights|cursors
-    - clear the selections|highlights|cursors
-- indexed classes|functions|files|words
-    - run the term command class|func|file|word
+- selections, highlights, cursors
+    - clear the selections, highlights or cursors
+- classes, functions, files, words
+    - run **coffee** command `class`, `func`, `file` or `word`
+    - runs the **term** command if **`⌘`** is pressed

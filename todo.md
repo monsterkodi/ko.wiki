@@ -9,8 +9,6 @@
     - debug command
 
 - tabs
-    - propagate changes to foreign inactive tabs
-    - don't save on switching tabs, save state in tab instead
     - display git status?
     - disable drag of single tab
 
@@ -20,10 +18,25 @@
     - display git status somehow
     - term command: .name 
     - remember browsed objects
+    - drag and drop between windows?
+
+- debugger
+    - make browser more usable
+        - delete or deactivate breakpoints
+        - minimize first column size
+    - show current program pointer as arrow in meta
+    - store breakpoints in debugger to prefs
+    - update moved breakpoints to debugger before save
+    - set breakpoint in debugged window from debugger window
+    - display breakpoints of debugged window in debugger window
+
+- fix meta 'class' sometimes not opening new file
 
 - make jumpTo work over project boundaries
 
-- refactor konrad code
+- konrad
+    - refactor code
+    - fix not working when started with kappo
 
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
 
@@ -55,8 +68,6 @@
 - ls (color-ls + meta?)
 
 #### nice to have
-- dirty status in window list
 - resizable minimap
 - macro for renaming file
-- tail -f mode?
 - correct highlighting of multiline- and complex strings (string interpolation)

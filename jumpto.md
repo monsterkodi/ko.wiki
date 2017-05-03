@@ -6,10 +6,10 @@
 #  0000000    0000000   000   000  000                 000      0000000   
 --->
 jump to certain file locations by ...
-- pressing **⌥enter** 
-- or click while pressing **⌥**
+- pressing **`⌥enter`** 
+- or click while pressing **`⌥`**
     
-ko will evaluate the text at the cursor|mouse position and ...
+ko will evaluate the text at the cursor or mouse position and ...
 - open the file
 - jump to the class definition
 - jump to the function definition

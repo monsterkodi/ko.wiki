@@ -8,14 +8,12 @@
     - minimize first browser column size
 
 - tabs
-    - display git status?
     - disable drag of single tab
     - drag and drop between windows?
 
 - fix meta 'class' not opening new file
 
 - browser
-    - display git status somehow
     - term command: .name 
 
 - fix meta 'class' sometimes not opening new file

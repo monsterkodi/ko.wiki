@@ -2,33 +2,21 @@
 
 - debugger
     - filter funcs, nulls?
-    - remove breakpoint when deleted in browser
     - store breakpoints in debugger to prefs
-    - retrieve breakpoints from debugger on opening file
     - update moved breakpoints to debugger before save
     - debug command
+    - minimize first browser column size
 
 - tabs
     - display git status?
     - disable drag of single tab
+    - drag and drop between windows?
 
 - fix meta 'class' not opening new file
 
 - browser
     - display git status somehow
     - term command: .name 
-    - remember browsed objects
-    - drag and drop between windows?
-
-- debugger
-    - make browser more usable
-        - delete or deactivate breakpoints
-        - minimize first column size
-    - show current program pointer as arrow in meta
-    - store breakpoints in debugger to prefs
-    - update moved breakpoints to debugger before save
-    - set breakpoint in debugged window from debugger window
-    - display breakpoints of debugged window in debugger window
 
 - fix meta 'class' sometimes not opening new file
 

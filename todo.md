@@ -1,11 +1,12 @@
 #### todo/ideas
 
 - debugger
+    - filter funcs, nulls?
+    - remove breakpoint when deleted in browser
     - store breakpoints in debugger to prefs
     - retrieve breakpoints from debugger on opening file
     - update moved breakpoints to debugger before save
     - debug command
-    - control buttons in commandline
 
 - tabs
     - propagate changes to foreign inactive tabs
@@ -15,19 +16,10 @@
 
 - fix meta 'class' not opening new file
 
-- diffbar
-    - watch .git to update when rev changes
-
 - browser
-    - fix scroll in empty columns
     - display git status somehow
-    - display html and js in editor
-    - start consecutive searches from current items
-    - don't navigate to file when already active
-    - sort functions by line number
     - term command: .name 
     - remember browsed objects
-    - macro to browse prefs? (.prefs.store)
 
 - make jumpTo work over project boundaries
 
@@ -36,8 +28,6 @@
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
 
 - fix broken history in prefs
-
-- set breakpoints in electron
 
 - fix shift click whith multiple selections 
 - highlights:

@@ -11,9 +11,10 @@ ko displays git diff status in the line numbers:
 - green: changed lines
 - blue: inserted lines
 
-#### revert to commit 
+the differences are calculated when the file is loaded or changed on disk.
+while this editing, the difference markers are moved relatively, so older (saved) changes
+are displayed accurately, but the newer ones only show when the file is saved.
 
-press **`⌘U`** to revert all lines with a cursor to previous git commit.
+#### toggle commit
 
-this feature should only be used on unmodified buffers since the differences shown are 
-relatative to the file on disk.
+press **`⌘U`** to toggle selected or cursor lines between committed and saved state.

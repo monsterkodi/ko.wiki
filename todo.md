@@ -1,5 +1,10 @@
 #### todo/ideas
 
+- togglegit
+    - highlight changed parts for reverted changed lines
+    - toggle whole block on click
+    - toggle single line on ctrl-click
+
 - debugger
     - filter funcs, nulls?
     - store breakpoints in debugger to prefs

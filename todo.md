@@ -1,9 +1,15 @@
 #### todo/ideas
 
+- make ignore dotfiles the default in file browser
+
+- log 
+    - fix flex resize when log is open
+    - colorize files
+
 - togglegit
+    - store cursors and selections in toggled changes
+    - update cursors and selections on toggle
     - highlight changed parts for reverted changed lines
-    - toggle whole block on click
-    - toggle single line on ctrl-click
 
 - debugger
     - filter funcs, nulls?

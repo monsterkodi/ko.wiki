@@ -15,10 +15,10 @@
     - [find](./find)
     - [search](./search)
     - [browse](./browser)
-    - [macro](./macro)
     - [terminal](./terminal)
+    - [coffee](./coffee)
     - [build](./build)
-    - [coffee](./coffeescript)
+    - [macro](./macro)
 - editing
     - [multicursors](./multicursors)
     - [asciiheader](./asciiheader)

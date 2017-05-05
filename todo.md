@@ -1,14 +1,13 @@
 #### todo/ideas
 
-- make ignore dotfiles the default in file browser
-
 - log 
     - fix flex resize when log is open
     - colorize files
+    - jump to files on simple click (without alt)
 
 - togglegit
-    - store cursors and selections in toggled changes
-    - update cursors and selections on toggle
+    - store selections in toggled changes
+    - update selections on toggle
     - highlight changed parts for reverted changed lines
 
 - debugger

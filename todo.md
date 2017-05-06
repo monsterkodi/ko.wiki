@@ -2,13 +2,12 @@
 
 - log 
     - fix flex resize when log is open
-    - colorize files
-    - jump to files on simple click (without alt)
 
 - togglegit
+    - display whitespace changes in gray
     - store selections in toggled changes
     - update selections on toggle
-    - highlight changed parts for reverted changed lines
+    - highlight changed parts for reverted changed lines?
 
 - debugger
     - filter funcs, nulls?

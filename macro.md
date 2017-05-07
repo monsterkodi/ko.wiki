@@ -9,6 +9,8 @@ general
 - **help** displays a list of keyboard shortcuts
 - **test** runs tests
 - **inv** toggle display of line endings
+- **clean** remove trailing spaces
+- **colors** toggle [pigments](./pigments)
 - **fps** toggle the fps graph besides the info area
 
 coffee-script

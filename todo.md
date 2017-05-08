@@ -4,7 +4,6 @@
     - fix flex resize when log is open
 
 - togglegit
-    - display whitespace changes in gray
     - store selections in toggled changes
     - update selections on toggle
     - highlight changed parts for reverted changed lines?

@@ -7,6 +7,7 @@
     - fix initials command output lines not showing in terminal 
     - fix lines vanishing at bottom when resizing editor (larger)
     - fix number diffbar metas not updated when undoing line insertions
+    - fix lines not cleared when command+k on terminal or logview
 
 - log 
     - fix flex resize when log is open

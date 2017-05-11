@@ -1,5 +1,13 @@
 #### todo/ideas
 
+- scroll
+        
+    - fix cursors and selections gone after save
+    - fix meta topbot not visible after save
+    - fix initials command output lines not showing in terminal 
+    - fix lines vanishing at bottom when resizing editor (larger)
+    - fix number diffbar metas not updated when undoing line insertions
+
 - log 
     - fix flex resize when log is open
 

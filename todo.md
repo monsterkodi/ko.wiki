@@ -1,13 +1,10 @@
 #### todo/ideas
 
 - scroll
-        
-    - fix cursors and selections gone after save
-    - fix meta topbot not visible after save
-    - fix initials command output lines not showing in terminal 
-    - fix lines vanishing at bottom when resizing editor (larger)
+    
+    - fix click in commandlist
+    - fix diffbar undo of deleted lines leaving ghost lines below (div position?)
     - fix number diffbar metas not updated when undoing line insertions
-    - fix lines not cleared when command+k on terminal or logview
 
 - log 
     - fix flex resize when log is open
@@ -71,6 +68,5 @@
 - ls (color-ls + meta?)
 
 #### nice to have
-- resizable minimap
-- macro for renaming file
+- renaming file
 - correct highlighting of multiline- and complex strings (string interpolation)

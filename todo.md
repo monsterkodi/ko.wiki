@@ -1,12 +1,16 @@
 #### todo/ideas
 
 - scroll
-    
+    - fix numbers in commandlist
     - fix click in commandlist
     - fix diffbar undo of deleted lines leaving ghost lines below (div position?)
-    - fix number diffbar metas not updated when undoing line insertions
+    - fix number metas not updated when undoing line insertions
 
-- log 
+- highlights:
+    - unhighlight words when cursor moves outside word highlights
+    - highlight selection when single selection is set
+
+- log
     - fix flex resize when log is open
 
 - togglegit
@@ -28,7 +32,7 @@
 - fix meta 'class' not opening new file
 
 - browser
-    - term command: .name 
+    - term command: .name
 
 - fix meta 'class' sometimes not opening new file
 
@@ -42,21 +46,18 @@
 
 - fix broken history in prefs
 
-- fix shift click whith multiple selections 
-- highlights:
-    - unhighlight words when cursor moves outside word highlights
-    - highlight selection when single selection is set
+- fix shift click whith multiple selections
 
 - list actions instead of cheet.md in help macro
 - check large file performance
 
 - term command to list project|pkg dirs
 
-- limit size of range for bracket matching 
+- limit size of range for bracket matching
 
 #### editing
 - rectangular text selection via mouse
-- double click into selection: remove from selection when mod == shift 
+- double click into selection: remove from selection when mod == shift
 - don't scroll when no new range added with command+d
 - delete forward swallows spaces?
 - when pasting text at indent level, remove leading space columns

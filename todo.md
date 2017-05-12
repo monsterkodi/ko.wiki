@@ -1,10 +1,13 @@
 #### todo/ideas
 
 - scroll
-    - fix numbers in commandlist
-    - fix click in commandlist
-    - fix diffbar undo of deleted lines leaving ghost lines below (div position?)
-    - fix number metas not updated when undoing line insertions
+    - fix view update when deleting multiple lines
+
+- transformators
+    - lowercase
+    - uppercase
+    - titlecase
+    - sort
 
 - highlights:
     - unhighlight words when cursor moves outside word highlights
@@ -29,6 +32,8 @@
     - disable drag of single tab
     - drag and drop between windows?
 
+- diffbar doesn't show deleted first line
+    
 - fix meta 'class' not opening new file
 
 - browser

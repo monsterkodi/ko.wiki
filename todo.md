@@ -5,6 +5,7 @@
 - update macro docs
 
 - transformator macros
+    - fix selections in same line for trans
     - increment
     - decrement
     - count up

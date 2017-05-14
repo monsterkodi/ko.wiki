@@ -1,13 +1,20 @@
 #### todo/ideas
 
-- scroll
-    - fix view update when deleting multiple lines
+- fix autocomplete
 
-- transformators
+- transformator macros
     - lowercase
     - uppercase
     - titlecase
+    - basename
+    - filename
+    - unresolve
+    - resolve
+    - reverse
     - sort
+    - increment
+    - decrement
+    - count
 
 - highlights:
     - unhighlight words when cursor moves outside word highlights
@@ -33,7 +40,7 @@
     - drag and drop between windows?
 
 - diffbar doesn't show deleted first line
-    
+
 - fix meta 'class' not opening new file
 
 - browser

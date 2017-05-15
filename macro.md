@@ -16,9 +16,9 @@
 
 ![sort](img/macro_sort.gif)
 
-- **asc** sort selected texts ascending
-- **desc** sort selected texts descending
-- **sort** toggle between **asc** and **desc**
+- **up** sort selected texts ascending
+- **down** sort selected texts descending
+- **sort** toggle between **up** and **down**
 - **reverse** **`⌘⌥^R`** reverse selected texts 
 
 ### general

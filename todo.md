@@ -1,8 +1,8 @@
 #### todo/ideas
 
-- fix autocomplete
 - command+r should undo search result edits if terminal has focus
 - update macro docs
+- nicer macro commandlist
 
 - transformator macros
     - increment
@@ -13,9 +13,6 @@
 - highlights:
     - unhighlight words when cursor moves outside word highlights
     - highlight selection when single selection is set
-
-- togglegit
-    - highlight changed parts for reverted changed lines?
 
 - debugger
     - filter funcs, nulls?
@@ -28,10 +25,9 @@
     - disable drag of single tab
     - drag and drop between windows
 
-- diffbar doesn't show deleted first line
-
-- fix meta 'class' not opening new file
-
+- togglegit
+    - highlight changed parts for reverted changed lines?
+    
 - browser
     - term command: .name
 

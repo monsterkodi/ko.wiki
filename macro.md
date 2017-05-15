@@ -7,11 +7,23 @@
 --->
 general
 - **help** displays a list of keyboard shortcuts
-- **test** runs tests
 - **inv** toggle display of line endings
-- **clean** remove trailing spaces
 - **colors** toggle [pigments](./pigments)
-- **fps** toggle the fps graph besides the info area
+- **fps** toggle fps graph besides the info area
+- **test** runs tests
+
+editing
+- **clean** remove trailing spaces
+- **upper** uppercase selected texts
+- **lower** lowercase selected texts
+- **toggleCase** toggle between **upper**, **lower** and **title**
+- **title** titlecase selected texts
+- **reverse** reverse selected texts
+- **asc** sort selected texts ascending
+- **desc** sort selected texts descending
+- **sort** toggle between **asc** and **desc**
+
+![sort](img/macro_sort.gif)
 
 coffee-script
 - **dbg** insert log line which outputs class.method + variables under cursors

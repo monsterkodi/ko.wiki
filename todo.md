@@ -5,7 +5,6 @@
 - update macro docs
 
 - transformator macros
-    - fix selections in same line for trans
     - increment
     - decrement
     - count up
@@ -15,12 +14,7 @@
     - unhighlight words when cursor moves outside word highlights
     - highlight selection when single selection is set
 
-- log
-    - fix flex resize when log is open
-
 - togglegit
-    - store selections in toggled changes
-    - update selections on toggle
     - highlight changed parts for reverted changed lines?
 
 - debugger
@@ -32,7 +26,7 @@
 
 - tabs
     - disable drag of single tab
-    - drag and drop between windows?
+    - drag and drop between windows
 
 - diffbar doesn't show deleted first line
 

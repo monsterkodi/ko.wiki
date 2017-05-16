@@ -1,14 +1,6 @@
 #### todo/ideas
 
 - command+r should undo search result edits if terminal has focus
-- update macro docs
-- nicer macro commandlist
-
-- transformator macros
-    - increment
-    - decrement
-    - count up
-    - count down
 
 - highlights:
     - unhighlight words when cursor moves outside word highlights

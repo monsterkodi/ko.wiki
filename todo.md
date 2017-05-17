@@ -22,6 +22,8 @@
     
 - browser
     - term command: .name
+    - rename file
+    - move file to trash
 
 - fix meta 'class' sometimes not opening new file
 
@@ -56,7 +58,3 @@
 #### terminal
 - fix broken syntax highlighting when editing
 - ls (color-ls + meta?)
-
-#### nice to have
-- renaming file
-- correct highlighting of multiline- and complex strings (string interpolation)

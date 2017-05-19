@@ -25,6 +25,7 @@
 
 - **clean** remove trailing spaces in all lines
 - **help** displays a list of keyboard shortcuts
+- **blink** toggle cursor blinking
 - **inv** toggle display of line endings
 - **colors** toggle [pigments](./pigments)
 - **fps** toggle fps graph besides the info area

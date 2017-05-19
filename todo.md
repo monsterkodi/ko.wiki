@@ -21,6 +21,7 @@
     - highlight changed parts for reverted changed lines?
     
 - browser
+    - indent funcs in funcs
     - term command: .name
     - rename file
     - move file to trash

@@ -12,9 +12,12 @@ ko displays git diff status in the line numbers:
 - blue: inserted lines
 
 the differences are calculated when the file is loaded or changed on disk.
-while this editing, the difference markers are moved relatively, so older (saved) changes
+while editing, the difference markers are moved relatively, so older (saved) changes
 are displayed accurately, but the newer ones only show when the file is saved.
 
 #### toggle commit
 
 press **`⌘U`** to toggle selected or cursor lines between committed and saved state.
+
+click on a changed line number to toggle the whole block of changes.
+hold **`^`** to toggle only the clicked line.

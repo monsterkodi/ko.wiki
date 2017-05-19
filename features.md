@@ -60,6 +60,7 @@
 **syntax highlighting**
 - for coffee, cpp, h, html, js, json, md, noon, pug, py, sh, styl       
 - ansi-colors in [terminal](./terminal)
+- bright and dark scheme
 
 **[coffee-script](./coffee)**
 - [coffee](./coffee) REPL to execute code in window or main process 

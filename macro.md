@@ -28,7 +28,7 @@
 - **inv** toggle display of line endings
 - **fps** toggle fps graph besides the info area
 - **test** runs tests
-- **color** toggle [pigments](./pigments)
+- **color** **`^⌥⌘p`** toggle [pigments](./pigments)
 
 ![color](img/macro_color.gif)
 

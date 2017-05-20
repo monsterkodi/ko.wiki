@@ -1,5 +1,8 @@
 #### todo/ideas
 
+- setup balancer for other file types
+- fix balancer comments in .noon 
+
 - command+r should undo search result edits if terminal has focus
 
 - highlights:

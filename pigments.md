@@ -9,3 +9,6 @@
 ![pigments](img/pigments.png)
 
 **`^⌥⌘p`** to toggle color preview
+or use the (color)[./macro] macro
+
+![color](img/macro_color.gif)

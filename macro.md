@@ -1,11 +1,10 @@
-<!---
+<!--
 # 00     00   0000000    0000000  00000000    0000000 
 # 000   000  000   000  000       000   000  000   000
 # 000000000  000000000  000       0000000    000   000
 # 000 0 000  000   000  000       000   000  000   000
 # 000   000  000   000   0000000  000   000   0000000 
---->
-
+-->
 
 ![case](img/macro_case.gif)
 
@@ -27,9 +26,17 @@
 - **help** displays a list of keyboard shortcuts
 - **blink** toggle cursor blinking
 - **inv** toggle display of line endings
-- **colors** toggle [pigments](./pigments)
 - **fps** toggle fps graph besides the info area
 - **test** runs tests
+- **color** toggle [pigments](./pigments)
+
+![color](img/macro_color.gif)
+
+- **col**   `num` `delta` duplicate main cursor horizontally 
+- **line**  `num` `delta` duplicate main cursor vertically  
+- **count** `dec|hex|bin` `offset` `delta` insert numbers at cursors         
+- **add** `num` add to selected numbers
+- **sub** `num` subtract from selected numbers
 
 ### coffee-script
 - **dbg** insert log line which outputs class.method + variables under cursors

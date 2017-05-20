@@ -52,9 +52,9 @@ if an argument is a single letter, only items that start with that letter will b
 otherwise items containing the argument are included.
 
 examples:
-- `class` will list all indexed classes
-- `class a z` will list only classes starting with `a` or `z` (*Apple* and *Zorro*, but not *Jazz*)
-- `class edit` will list classes containing the word `edit` (*Editor* as well as *TextEditor*)
+- `class` browse all indexed classes
+- `class a z` browse only classes starting with `a` or `z` (*Apple* and *Zorro*, but not *Jazz*)
+- `class edit` browse classes containing the word `edit` (*Editor* as well as *TextEditor*)
 
 #### shortcuts
 

@@ -19,7 +19,7 @@
     - [coffee](./coffee)
     - [build](./build)
     - [macro](./macro)
-- editing
+- [editing](./gifs)
     - [multicursors](./multicursors)
     - [asciiheader](./asciiheader)
     - [matching](./matching)

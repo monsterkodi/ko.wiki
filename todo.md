@@ -8,8 +8,6 @@
 
 #### todo/ideas
 
-- fix balancer comments in .noon 
-
 - command+r should undo search result edits if terminal has focus
 
 - highlights
@@ -51,13 +49,13 @@
 - fix shift click whith multiple selections
 
 - list actions instead of cheet.md in help macro
-- check large file performance
+- check large file performance (bracket match limit?)
+    - limit size of range for bracket matching
 
 - term command to list project|pkg dirs
 
-- limit size of range for bracket matching
-
 #### editing
+
 - rectangular text selection via mouse
 - double click into selection: remove from selection when mod == shift
 - don't scroll when no new range added with command+d
@@ -67,5 +65,6 @@
 - update cursor positions on foreign changes
 
 #### terminal
+
 - fix broken syntax highlighting when editing
 - ls (color-ls + meta?)

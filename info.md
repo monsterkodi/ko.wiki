@@ -11,13 +11,16 @@
 at the right end of the commandline some useful numbers are displayed:
 
 - top row:
+    
     - cursor column
     - [cursors]
     - [selections]
     - [highlights]
     - indexed classes
     - indexed functions
+    
 - bottom row:
+    
     - cursor line
     - line count
     - indexed files

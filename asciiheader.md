@@ -13,6 +13,7 @@
 if the cursor is not in a header already, one will be generated for the selected text or the word at the main cursor 
     
 in ascii-header mode ...
+
 - cursors are green
 - backspace deletes the header character at the cursors 
 - insert common characters as headers just by typing them

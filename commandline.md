@@ -7,6 +7,7 @@
 -->
 
 the commandline operates in different modes:
+
 - **[open](./open)**
 - **[goto](./goto)**
 - **[find](./find)**
@@ -24,6 +25,7 @@ clicking on the command name lists all modes and their shortcuts:
 ![commandline](img/commandline.png)
 
 #### shortcuts for moving the commandline:
+
 - **`^up|down`** move commandline up|down
 - **`⌘up|down`** move commandline to top|bottom of window
 - **`⌥up|down`** move commandline a quarter of window up|down

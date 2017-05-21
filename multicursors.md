@@ -7,11 +7,14 @@
 -->
 
 ko differs a bit from common implementations of multicursors:
+
 - not all cursors are equal:
     - main cursor is always distuingishable
     - main cursor can be moved independently from other cursors
+    
 - in most cases cursors are kept in their respective lines
     - no weird cursor chaos when some cursors cross line boundaries and some don't
+    
 - cursors can be positioned after the end of lines
     - cursors after the end of line have two representations: blue and orange/yellow
     - the orange/yellow position shows where text will be inserted
@@ -20,6 +23,7 @@ ko differs a bit from common implementations of multicursors:
 ![cursors](img/cursors.png)
 
 #### shortcuts:
+
 - **`⌘click`**               add or remove single cursor
 - **`⌘up|down`**             grow all vertical cursor lines up or down
 - **`^⇧up|down`**            grow only main cursor line up or down

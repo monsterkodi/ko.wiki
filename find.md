@@ -7,6 +7,7 @@
 -->
 
 search in current file
+
 - **`⌘F`**  case insensitive
 - **`^F`**  case sensitive
 - **`⌥F`**  regexp insensitive
@@ -14,7 +15,8 @@ search in current file
 - **`⌘⌥F`** fuzzy search
 - **`⌘^F`** glob search
      
-when the find commandline has focus
+when the commandline has focus
+
 - **`enter`**       select next highlighted word
 - **`shift+enter`** select previous highlighted word
 - **`tab`**         set focus on editor

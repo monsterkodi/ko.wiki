@@ -15,14 +15,17 @@ it is nice to do quick math calculations or other single line tasks.
 code execution can take place in the **main** or the **window** process:
 
 - **`⌘⇧C`** code is evaluated in the **main** process ...
+    
     - indexer internals and electron BrowserWindows are accessible via the global `main` object.
     - results are persistent for the lifetime of the application
 
 - **`⌘C`** code is evaluated in the **window** process ...
+    
     - window internals are accessible globally, e.g. editor.lines() will print the current editor text.
     - results are persistent for the lifetime of the window
 
 in both cases the coffee-script environment has ...
+
 - Math methods referenced on the global level: `sin`, `floor`, `min`, `max`, ...
 - some modules pre-required: `path`, `fs`, `post`, `noon`, `colors`, `electron`
 
@@ -34,6 +37,7 @@ if the entered command starts with a dot,
 the remaining text is evaluated and the result will be shown in the object browser.
 
 examples:
+
 - `.` browse the global object (shortcut for the `.window` or `.global` shortcuts :)
 - `.prefs.store` browse the preferences
 - `.main.indexer.classes` browse raw data of indexed classes in the main process
@@ -42,7 +46,8 @@ examples:
 
 ![indexer browser](img/browseindexer.png)
 
-some special commands let you browse objects from the indexer
+some special commands let you browse objects from the indexer:
+
 - `class`
 - `func`
 - `file`
@@ -53,6 +58,7 @@ if an argument is a single letter, only items that start with that letter will b
 otherwise items containing the argument are included.
 
 examples:
+
 - `class` browse all indexed classes
 - `class a z` browse only classes starting with `a` or `z` (*Apple* and *Zorro*, but not *Jazz*)
 - `class edit` browse classes containing the word `edit` (*Editor* as well as *TextEditor*)

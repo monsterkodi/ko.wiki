@@ -7,6 +7,7 @@
 -->
 
 ko displays git diff status in the line numbers:
+
 - red: deleted lines
 - green: changed lines
 - blue: inserted lines

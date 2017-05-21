@@ -7,10 +7,12 @@
 -->
 
 jump to certain file locations by ...
+
 - pressing **`⌥enter`** 
 - or click while pressing **`⌥`**
     
 ko will evaluate the text at the cursor or mouse position and ...
+
 - open the file
 - jump to the class definition
 - jump to the function definition

@@ -10,6 +10,7 @@ to move tabs with the mouse, drag the file name
 (dragging blank areas in tabs will move the window).
 
 #### shortcuts:
+
 - **`⌘N`**          create new tab with empty buffer
 - **`⌘W`**          close active tab, closes window if it was the last one
 - **`^W`**          close file in active tab 

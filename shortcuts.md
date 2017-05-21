@@ -7,6 +7,7 @@
 -->
 
 ## various shortcuts
+
 - **`F2`**          global shortcut to activate ko
 - **`⌘E`**          (selects word under cursor and) highlights occurences of selected word
 - **`⌘G`**          select next highlight (works for string and bracket highlights as well)

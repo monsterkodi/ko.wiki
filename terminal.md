@@ -11,6 +11,7 @@
 **`⌘,`** activates the pseudo terminal
 
 #### special commands
+
 - **alias** [[name] command]
     - without argument: list aliases
     - with one argument: clear alias
@@ -43,6 +44,7 @@
 **class**, **func**, **file** and **word** results can be filtered by adding an regular expression argument.
 
 e.g. `class Term|Command` will list classes which contain the words Term or Command:
+
 - Term
 - Terminal
 - Command

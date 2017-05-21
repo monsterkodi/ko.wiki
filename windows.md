@@ -7,6 +7,7 @@
 -->
 
 #### shortcuts:
+
 - **`⌘W`**      close window if it has one tab
 - **`⌘⇧W`**     close all windows except active window
 - **`⌘⇧N`**     clone current file in new window

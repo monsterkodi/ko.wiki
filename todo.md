@@ -12,7 +12,7 @@
 
 - command+r should undo search result edits if terminal has focus
 
-- highlights:
+- highlights
     - unhighlight words when cursor moves outside word highlights
     - highlight selection when single selection is set
 

@@ -15,7 +15,7 @@ search in current file
 - **`⌘^F`** glob search
      
 when the find commandline has focus
-- **`enter`** select next highlighted word
+- **`enter`**       select next highlighted word
 - **`shift+enter`** select previous highlighted word
-- **`tab`** set focus on editor
-- **`⌘enter`** select next highlighted word and set focus on editor
+- **`tab`**         set focus on editor
+- **`⌘enter`**      select next highlighted word and set focus on editor

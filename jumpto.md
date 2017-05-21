@@ -15,7 +15,6 @@ ko will evaluate the text at the cursor or mouse position and ...
 - jump to the class definition
 - jump to the function definition
     
-if it can't find a matching file, class or function:
-- performs a search in the project files
+if it can't find a matching file, class or function it performs a search in the project files
 
 this feature works everywhere (editor, terminal, commandline, logview, browser)

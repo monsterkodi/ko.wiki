@@ -24,6 +24,7 @@ at the right end of the commandline some useful numbers are displayed:
     - indexed words
 
 when clicking on these numbers:
+
 - cursor column, cursor line
     - set cursor to column or line 0
 - line count

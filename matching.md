@@ -5,6 +5,7 @@
 000 0 000  000   000     000     000       000   000  000  000  0000  000   000  
 000   000  000   000     000      0000000  000   000  000  000   000   0000000   
 -->
+
 matching brackets and string borders are highlighted automatically for the main cursor:
 
 ![matching](img/matching.png)

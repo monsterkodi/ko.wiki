@@ -5,6 +5,7 @@
 000  000  0000  000       000   000
 000  000   000  000        0000000 
 -->
+
 ![info](img/info.png)
 
 at the right end of the commandline some useful numbers are displayed:

@@ -5,6 +5,7 @@
      000  000   000  000   000  000   000     000     000       000   000     000          000
 0000000   000   000   0000000   000   000     000      0000000   0000000      000     0000000 
 -->
+
 ## various shortcuts
 - **`F2`** global shortcut to activate ko
 - **`⌘E`** (selects word under cursor and) highlights occurences of selected word

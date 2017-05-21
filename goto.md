@@ -5,6 +5,7 @@
 000   000  000   000     000     000   000
  0000000    0000000      000      0000000 
 -->
+
 **`⌘;`** activates the goto command
 
 enter some **text** to jump to a function, class or file (fuzzy matched)

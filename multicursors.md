@@ -5,6 +5,7 @@
 000 0 000  000   000  000         000     000  000       000   000  000   000       000  000   000  000   000       000
 000   000   0000000   0000000     000     000   0000000   0000000   000   000  0000000    0000000   000   000  0000000 
 -->
+
 ko differs a bit from common implementations of multicursors:
 - not all cursors are equal:
     - main cursor is always distuingishable

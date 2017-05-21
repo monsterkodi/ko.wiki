@@ -5,6 +5,7 @@
 000   000  000        000       000  0000
  0000000   000        00000000  000   000
 -->
+
 opens files quickly via fuzzy matching
 - **`⌘P`** open file quickly
 - **`⌘⇧P`** open file quickly in new tab

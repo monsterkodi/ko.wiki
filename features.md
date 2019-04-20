@@ -30,7 +30,6 @@
 - column based browser inspired by the first Project Builder
 - can navigate directories as well as objects
 - file browser displays some common image formats
-- object browser displays outerHTML of DOM elements and javascript of functions
 
 **[diffbar](./diffbar)**
 - git diff shown in line numbers

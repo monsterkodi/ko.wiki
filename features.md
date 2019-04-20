@@ -16,15 +16,9 @@
 - a single input field to ...
     - navigate the file system and [open](./open) files quickly
     - [find](./find) in text and [search](./search) in files
-    - input [terminal](./terminal)-, [script](./coffee)- and [macro](./macro)-commands
+    - execute [macro](./macro)-commands
     - [goto](./goto) lines or class/method/function-definitions
 - seperate histories for each command type
-
-**[terminal](./terminal)**
-- has a minimap
-- alias, history
-- can echo commands as [ascii-headers](./asciiheader)
-- output of commands editable/searchable
 
 **[search](./search)**
 - search for strings/regexp/glob in project files
@@ -60,14 +54,10 @@
 
 **syntax highlighting**
 - for coffee, cpp, h, html, js, json, md, noon, pug, py, sh, styl       
-- ansi-colors in [terminal](./terminal)
 - bright and dark scheme
 
 **[coffee-script](./coffee)**
-- [coffee](./coffee) REPL to execute code in window or main process 
 - automatically indexes local required files
-- [terminal](./terminal) commands to list classes, functions or files
-- [coffee](./coffee) commands to browse classes, functions or files
 - [macros](./macro) to create class templates and insert `require` or `log` statements
 - autoconverts 'simple' strings when `#{}` is inserted
 - removes `then` when breaking single-line `when` or `if` statements  

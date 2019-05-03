@@ -28,8 +28,8 @@
 
 **[browser](./browser)**
 - column based browser inspired by the first Project Builder
-- can navigate directories as well as objects
-- file browser displays some common image formats
+- displays classes and methods in preview column for some languages
+- can display some common image formats
 
 **[diffbar](./diffbar)**
 - git diff shown in line numbers
@@ -58,7 +58,7 @@
 **[coffee-script](./coffee)**
 - automatically indexes local required files
 - [macros](./macro) to create class templates and insert `require` or `log` statements
-- autoconverts 'simple' strings when `#{}` is inserted
+- auto-converts 'simple' strings when `#{}` is inserted
 - removes `then` when breaking single-line `when` or `if` statements  
 - adds `then` when joining line after `when` or `if` statements  
 - deletes whitespace after function names when surrounding selected arguments with ()

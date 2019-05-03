@@ -13,8 +13,6 @@ the commandline operates in different modes:
 - **[find](./find)**
 - **[search](./search)**
 - **[browse](./browser)**
-- **[term](./terminal)**
-- **[coffee](./coffee)**
 - **[macro](./macro)**
 
 some commands have submodes that slightly change the original behavior.

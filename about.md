@@ -27,6 +27,5 @@
     - [tabs](./tabs)
 - [shortcuts](./shortcuts)
 - [settings](./settings)
-- [install](./install)
 - [todo](./todo)
 

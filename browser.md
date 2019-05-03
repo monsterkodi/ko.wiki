@@ -30,5 +30,3 @@ click while holding **`⌘`** or **`⌥⌘`** to open it in a new tab or window.
 - **`~`** loads the home directory
 - **`/`** loads the root directory
 - **`⌘K`** to clean up the column layout
-
-the browser can also be used to [browse objects](./coffee).

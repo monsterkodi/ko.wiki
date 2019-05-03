@@ -9,21 +9,14 @@
 #### todo/ideas
 
 - command+r should undo search result edits if terminal has focus
-
 - highlights
     - unhighlight words when cursor moves outside word highlights
-
 - tabs
     - drag and drop between windows
-    
 - make jumpTo work over project boundaries
-
 - add javascript methods to indexer at startup (eg. getOwnPropertyNames, Object, Array, etc)
-
 - fix broken history in prefs
-
 - fix shift click with multiple selections
-
 - check large file performance (bracket match limit?)
     - limit size of range for bracket matching
 
